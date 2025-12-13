@@ -1,0 +1,25 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "email-worker"
+version = "0.1.0"
+description = "Async email worker consuming RabbitMQ messages"
+requires-python = ">=3.11"
+
+dependencies = [
+    "pydantic>=2.0",
+    "pydantic-settings>=2.0",
+    "aio-pika>=9.0",
+    "email-validator",
+    "jinja2",
+    "python-dotenv",
+    "loguru"
+]
+
+[project.scripts]
+email-worker = "src.main:main"
+
+[tool.setuptools]
+packages = { find = { where = ["."] , include = ["src*"] } }

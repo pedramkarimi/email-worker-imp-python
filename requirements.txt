@@ -1,0 +1,40 @@
+aio-pika>=9.4
+pydantic>=2.7
+pydantic-settings>=2.3
+aiosmtplib>=3.0
+jinja2>=3.1
+tenacity>=8.3
+python-dotenv>=1.0
+email-validator>=2.1
+aiosmtplib
+
+
+
+
+
+
+
+# # Messaging (RabbitMQ)
+# aio-pika>=9.4
+
+# # Email
+# aiosmtplib>=3.0
+
+# # Config / Env
+# pydantic-settings>=2.0
+# python-dotenv>=1.0
+
+# # Validation / Models
+# pydantic>=2.6
+
+# # Logging
+# structlog>=24.0
+
+# # Retry / Resilience
+# tenacity>=8.2
+
+# # Time / Utils
+# python-dateutil>=2.9
+
+# # Typing (برای پایتون 3.11 اختیاری ولی مفید)
+# typing-extensions>=4.9
